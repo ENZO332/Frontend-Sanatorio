@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Frontend - Sistema de Guardia Hospitalaria
 
-## Getting Started
+Aplicación web desarrollada para la gestión de pacientes en una guardia hospitalaria, permitiendo registrar ingresos, visualizar la cola de atención y gestionar el flujo de pacientes según su nivel de emergencia.
 
-First, run the development server:
+Este proyecto fue desarrollado como parte de un TFI para la materia "Ingeniería de Software" del 4to nivel.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tecnologías utilizadas
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- Next.js
+- React
+- Material UI
+- JavaScript
+- CSS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Funcionalidades principales
 
-To learn more about Next.js, take a look at the following resources:
+- Autenticación de usuarios
+- Registro de pacientes
+- Registro de ingresos a guardia
+- Clasificación por nivel de emergencia
+- Visualización de la cola de atención
+- Atención de pacientes en espera
+- Consulta de pacientes en atención
+- Visualización del detalle de cada ingreso
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Arquitectura
 
-## Deploy on Vercel
+El frontend está organizado siguiendo una estructura modular:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Pages → Rutas principales de la aplicación
+- Components → Componentes reutilizables de UI
+- Services → Comunicación con la API backend
+- Models → Representación de datos
+- Hooks → Lógica reutilizable
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Conexión con el backend
+
+El frontend consume la API REST desarrollada en el backend:
+
+https://github.com/ENZO332/Backend-Sanatorio
+
+La URL del backend se configura mediante variables de entorno:
+
+NEXT_PUBLIC_API_URL=http://localhost:8080
+
+---
+
+## Configuración y ejecución
+
+1. Clonar el repositorio
+
+git clone https://github.com/ENZO332/Frontend-Sanatorio.git  
+cd Frontend-Sanatorio  
+
+---
+
+2. Instalar dependencias
+
+npm install  
+
+---
+
+3. Configurar variables de entorno
+
+Crear un archivo `.env` en la raíz del proyecto:
+
+NEXT_PUBLIC_API_URL=http://localhost:8080  
+
+---
+
+4. Ejecutar la aplicación
+
+npm run dev  
+
+---
+
+5. Abrir en navegador
+
+http://localhost:3000  
+
+---
+
+## Estado del proyecto
+
+✔ Versión estable funcional  
+En constante mejora  
+
+---
+
+## Autor
+
+Enzo Juarez  
+Estudiante de Ingeniería en Sistemas – UTN  
+
+---
+
+## Notas
+
+Este proyecto fue desarrollado como parte de una práctica académica orientada a simular un sistema real de gestión hospitalaria, integrando frontend y backend para representar un flujo completo de atención médica.
